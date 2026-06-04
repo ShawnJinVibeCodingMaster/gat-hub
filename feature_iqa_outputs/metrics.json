@@ -1,0 +1,202 @@
+{
+  "config": {
+    "data_dir": "E:\\AI project\\ai\\nero\\Task 1 Image Quality Assessment\\Task 1 Image Quality Assessment\\1. Images\\1. Training",
+    "label_csv": "E:\\AI project\\ai\\nero\\label.csv",
+    "output_dir": "E:\\AI project\\ai\\nero\\feature_iqa_outputs",
+    "feature_size": 256,
+    "test_size": 0.25,
+    "val_size": 0.2,
+    "seed": 42,
+    "cv_folds": 0,
+    "threshold_mode": "val_youden"
+  },
+  "label_meaning": {
+    "0": "quality good",
+    "1": "quality bad"
+  },
+  "selected_model": "logistic_l2",
+  "model_selection": [
+    {
+      "model": "logistic_l2",
+      "val_auc": 1.0,
+      "val_metrics": {
+        "accuracy": 1.0,
+        "auc": 1.0,
+        "sensitivity_recall": 1.0,
+        "specificity": 1.0,
+        "threshold": 0.7302279363354832,
+        "confusion_matrix": {
+          "tn": 31,
+          "fp": 0,
+          "fn": 0,
+          "tp": 4
+        }
+      }
+    },
+    {
+      "model": "svm_rbf",
+      "val_auc": 1.0,
+      "val_metrics": {
+        "accuracy": 1.0,
+        "auc": 1.0,
+        "sensitivity_recall": 1.0,
+        "specificity": 1.0,
+        "threshold": 0.4634075188540227,
+        "confusion_matrix": {
+          "tn": 31,
+          "fp": 0,
+          "fn": 0,
+          "tp": 4
+        }
+      }
+    },
+    {
+      "model": "random_forest",
+      "val_auc": 1.0,
+      "val_metrics": {
+        "accuracy": 1.0,
+        "auc": 1.0,
+        "sensitivity_recall": 1.0,
+        "specificity": 1.0,
+        "threshold": 0.6165558459773998,
+        "confusion_matrix": {
+          "tn": 31,
+          "fp": 0,
+          "fn": 0,
+          "tp": 4
+        }
+      }
+    }
+  ],
+  "threshold_source": "validation",
+  "train_counts": {
+    "0": 122,
+    "1": 17
+  },
+  "val_counts": {
+    "0": 31,
+    "1": 4
+  },
+  "test_counts": {
+    "0": 52,
+    "1": 7
+  },
+  "train_metrics": {
+    "accuracy": 1.0,
+    "auc": 1.0,
+    "sensitivity_recall": 1.0,
+    "specificity": 1.0,
+    "threshold": 0.7302279363354832,
+    "confusion_matrix": {
+      "tn": 122,
+      "fp": 0,
+      "fn": 0,
+      "tp": 17
+    }
+  },
+  "val_metrics": {
+    "accuracy": 1.0,
+    "auc": 1.0,
+    "sensitivity_recall": 1.0,
+    "specificity": 1.0,
+    "threshold": 0.7302279363354832,
+    "confusion_matrix": {
+      "tn": 31,
+      "fp": 0,
+      "fn": 0,
+      "tp": 4
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.9322033898305084,
+    "auc": 0.9697802197802198,
+    "sensitivity_recall": 0.7142857142857143,
+    "specificity": 0.9615384615384616,
+    "threshold": 0.7302279363354832,
+    "confusion_matrix": {
+      "tn": 50,
+      "fp": 2,
+      "fn": 2,
+      "tp": 5
+    }
+  },
+  "num_features": 120,
+  "feature_importance_source": "training",
+  "top_features": [
+    {
+      "feature": "gradient_skew",
+      "importance_mean": 0.0035358405657345197,
+      "importance_std": 0.0023631856349357436
+    },
+    {
+      "feature": "border_gray_max",
+      "importance_mean": 0.001446480231436864,
+      "importance_std": 0.0023979083126400838
+    },
+    {
+      "feature": "saturation_std",
+      "importance_mean": 0.0012375441980070974,
+      "importance_std": 0.0011920399640494277
+    },
+    {
+      "feature": "gray_max",
+      "importance_mean": 0.0011571841851494957,
+      "importance_std": 0.0020019806646120273
+    },
+    {
+      "feature": "dark_ratio",
+      "importance_mean": 0.0011250401800064536,
+      "importance_std": 0.001399279900975836
+    },
+    {
+      "feature": "center_gray_min",
+      "importance_mean": 0.0011089681774349436,
+      "importance_std": 0.0009245243984744387
+    },
+    {
+      "feature": "laplacian_var",
+      "importance_mean": 0.001060752169720384,
+      "importance_std": 0.0007407083652718239
+    },
+    {
+      "feature": "laplacian_abs_mean",
+      "importance_mean": 0.0007714561234330008,
+      "importance_std": 0.000763377826231956
+    },
+    {
+      "feature": "red_max",
+      "importance_mean": 0.0005143040822886746,
+      "importance_std": 0.00039236758649097435
+    },
+    {
+      "feature": "saturation_median",
+      "importance_mean": 0.0004982320797171536,
+      "importance_std": 0.0005770274211191575
+    },
+    {
+      "feature": "saturation_p05",
+      "importance_mean": 0.0004660880745741077,
+      "importance_std": 0.0006406663911280985
+    },
+    {
+      "feature": "red_skew",
+      "importance_mean": 0.00041787206685954076,
+      "importance_std": 0.0010905300838114764
+    },
+    {
+      "feature": "edge_density",
+      "importance_mean": 0.00020893603342977407,
+      "importance_std": 0.0004255288426510537
+    },
+    {
+      "feature": "hue_max",
+      "importance_mean": 0.0001767920282867319,
+      "importance_std": 0.0003833770633840263
+    },
+    {
+      "feature": "hue_min",
+      "importance_mean": 0.0001767920282867319,
+      "importance_std": 0.0003169894394618586
+    }
+  ]
+}
